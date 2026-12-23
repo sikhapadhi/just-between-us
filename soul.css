@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f6eee5;
+    font-family: Georgia, serif;
+    color: #63443b;
+}
+
+.soul-page {
+    min-height: 100vh;
+    padding: 35px;
+    position: relative;
+}
+
+.back-button {
+    text-decoration: none;
+    color: #765650;
+    font-size: 16px;
+}
+
+.content {
+    max-width: 720px;
+    margin: 100px auto;
+    text-align: center;
+}
+
+.subtitle {
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+    color: #a77c6b;
+}
+
+h1 {
+    font-size: clamp(32px, 6vw, 55px);
+    font-weight: normal;
+    font-style: italic;
+    margin-bottom: 25px;
+}
+
+.divider {
+    font-size: 30px;
+    margin: 30px 0;
+    color: #b77e72;
+}
+
+h2 {
+    font-size: 23px;
+    font-weight: normal;
+    font-style: italic;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.content p {
+    font-size: 17px;
+    line-height: 2;
+    margin-bottom: 22px;
+}
+
+.ending {
+    font-style: italic;
+    color: #95685a;
+}
+
+.heart {
+    font-size: 35px;
+    margin-top: 35px;
+    color: #b77e72;
+}
+
+@media (max-width: 600px) {
+    .content {
+        margin: 100px auto 40px;
+    }
+
+    .content p {
+        font-size: 15px;
+    }
+}
+h3 {
+    font-size: 25px;
+    font-weight: normal;
+    font-style: italic;
+    margin: 35px 0 25px;
+}
+
+.ending {
+    font-size: 21px;
+    line-height: 1.9;
+    font-style: italic;
+    color: #95685a;
+    margin: 40px 0;
+}
+
+.final-line {
+    font-style: italic;
+    color: #765650;
+}

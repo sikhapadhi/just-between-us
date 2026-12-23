@@ -1,0 +1,247 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(ellipse at top, #55415c 0%, transparent 55%),
+        linear-gradient(135deg, #171722, #292131, #171722);
+
+    font-family: Georgia, serif;
+    color: #f6e5e9;
+}
+
+/* Background Stars */
+
+.stars {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+
+    background-image:
+        radial-gradient(2px 2px at 10% 20%, #fff 50%, transparent),
+        radial-gradient(2px 2px at 80% 15%, #e9c6dd 50%, transparent),
+        radial-gradient(2px 2px at 35% 70%, #fff 50%, transparent),
+        radial-gradient(2px 2px at 90% 80%, #fff 50%, transparent),
+        radial-gradient(1px 1px at 55% 35%, #fff 50%, transparent);
+
+    background-size: 250px 250px;
+    opacity: 0.65;
+}
+
+/* Main Container */
+
+.thoughts-container {
+    position: relative;
+    z-index: 1;
+
+    min-height: 100vh;
+    padding: 35px 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Back Button */
+
+.back-button {
+    color: #d9c1d3;
+    text-decoration: none;
+    font-size: 14px;
+    font-style: italic;
+
+    margin-bottom: 25px;
+    transition: 0.3s;
+}
+
+.back-button:hover {
+    color: #fff;
+}
+
+/* Glass Card */
+
+.thoughts-card {
+    width: 100%;
+    max-width: 600px;
+
+    padding: 45px 40px;
+
+    background: rgba(255, 255, 255, 0.07);
+    backdrop-filter: blur(18px);
+
+    border: 1px solid rgba(238, 205, 231, 0.25);
+    border-radius: 25px;
+
+    box-shadow:
+        0 15px 50px rgba(0, 0, 0, 0.3),
+        inset 0 1px 1px rgba(255,255,255,0.08);
+
+    text-align: center;
+}
+
+/* Heading */
+
+.heart {
+    font-size: 40px;
+    color: #e6a6c4;
+    margin-bottom: 12px;
+}
+
+.small-heading {
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: #d6b5cc;
+    margin-bottom: 15px;
+}
+
+.thoughts-card h1 {
+    font-size: 42px;
+    font-weight: normal;
+    font-style: italic;
+    color: #f8e2eb;
+    margin-bottom: 15px;
+}
+
+.intro {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #d5c3d4;
+    margin-bottom: 35px;
+}
+
+/* Text Areas */
+
+.input-group {
+    text-align: left;
+    margin-bottom: 25px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 15px;
+    color: #f0dce8;
+    margin-bottom: 12px;
+}
+
+.input-group textarea {
+    width: 100%;
+    resize: vertical;
+
+    min-height: 115px;
+    padding: 16px;
+
+    background: rgba(255, 255, 255, 0.06);
+
+    border: 1px solid rgba(225, 190, 219, 0.3);
+    border-radius: 13px;
+
+    outline: none;
+
+    font-family: Georgia, serif;
+    font-size: 14px;
+    color: #fff0f5;
+    line-height: 1.7;
+
+    transition: 0.3s;
+}
+
+.input-group textarea::placeholder {
+    color: #b9a6bb;
+    font-style: italic;
+}
+
+.input-group textarea:focus {
+    border-color: #d99fbe;
+    background: rgba(255,255,255,0.1);
+}
+
+/* Send Button */
+
+#sendBtn {
+    width: 100%;
+    padding: 16px;
+
+    border: none;
+    border-radius: 30px;
+
+    background: linear-gradient(
+        135deg,
+        #d89bb8,
+        #a8759b
+    );
+
+    color: white;
+
+    font-family: Georgia, serif;
+    font-size: 17px;
+    font-style: italic;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#sendBtn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(216, 155, 184, 0.3);
+}
+
+#sendBtn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+#formStatus {
+    margin-top: 18px;
+    color: #f1c9df;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Bottom Note */
+
+.bottom-note {
+    margin-top: 30px;
+    padding-top: 22px;
+
+    border-top: 1px solid rgba(230, 190, 220, 0.2);
+
+    color: #cdb5ca;
+    font-size: 13px;
+    font-style: italic;
+    line-height: 1.7;
+}
+
+.footer-text {
+    margin-top: 25px;
+    color: #c8b0c8;
+    font-size: 13px;
+    font-style: italic;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .thoughts-container {
+        padding: 25px 15px;
+    }
+
+    .thoughts-card {
+        padding: 35px 22px;
+    }
+
+    .thoughts-card h1 {
+        font-size: 34px;
+    }
+
+    .intro {
+        font-size: 14px;
+    }
+
+}
