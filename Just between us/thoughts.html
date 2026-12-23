@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Your Thoughts ♡</title>
+
+    <link rel="stylesheet" href="thoughts.css">
+</head>
+
+<body>
+
+    <div class="stars"></div>
+
+    <main class="thoughts-container">
+
+        <a href="index.html" class="back-button">
+            ← Back to our little world
+        </a>
+
+        <div class="thoughts-card">
+
+            <div class="heart">♡</div>
+
+            <p class="small-heading">JUST BETWEEN US</p>
+
+            <h1>Your Thoughts</h1>
+
+            <p class="intro">
+                I've shared my heart with you.
+                Now I'd love to hear what's in yours.
+            </p>
+
+            <form id="thoughtForm"
+                action="https://formspree.io/f/myejbdvb"
+                method="POST">
+
+                <div class="input-group">
+
+                    <label>What are you thinking about us?</label>
+
+                    <textarea
+                        name="Thoughts About Us"
+                        placeholder="Write whatever is on your mind..."
+                        rows="4"></textarea>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Anything you'd like to tell me?</label>
+
+                    <textarea
+                        name="Something To Tell Sikha"
+                        placeholder="I'm listening..."
+                        rows="4"></textarea>
+
+                </div>
+
+                <input type="hidden"
+                    name="_subject"
+                    value="A little message for Sikha ♡">
+
+                <button type="submit" id="sendBtn">
+                    Send to Sikha ♡
+                </button>
+
+                <p id="formStatus"></p>
+
+            </form>
+
+            <div class="bottom-note">
+                Whatever is in your heart, there's space for it here. ♡
+            </div>
+
+        </div>
+
+        <p class="footer-text">
+            Some feelings are beautiful when shared. ✧
+        </p>
+
+    </main>
+
+    <script>
+
+        const form = document.getElementById("thoughtForm");
+        const status = document.getElementById("formStatus");
+        const button = document.getElementById("sendBtn");
+
+        form.addEventListener("submit", async function(e) {
+
+            e.preventDefault();
+
+            if (
+                !form.querySelector(
+                    'textarea[name="Thoughts About Us"]'
+                ).value.trim() &&
+                !form.querySelector(
+                    'textarea[name="Something To Tell Sikha"]'
+                ).value.trim()
+            ) {
+                status.textContent =
+                    "Write a little something before sending. ♡";
+                return;
+            }
+
+            button.disabled = true;
+            button.textContent = "Sending...";
+
+            try {
+
+                const response = await fetch(form.action, {
+                    method: "POST",
+                    body: new FormData(form),
+                    headers: {
+                        "Accept": "application/json"
+                    }
+                });
+
+                if (response.ok) {
+
+                    form.reset();
+
+                    status.textContent =
+                        "Your words have reached me. Thank you. ♡";
+
+                    button.textContent = "Sent with love ♡";
+
+                } else {
+                    throw new Error("Submission failed");
+                }
+
+            } catch (error) {
+
+                status.textContent =
+                    "Something went wrong. Please try again. ♡";
+
+                button.disabled = false;
+                button.textContent = "Send to Sikha ♡";
+
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>
