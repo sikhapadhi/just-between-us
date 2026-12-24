@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Just Between Us ♡</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Main Landing Page -->
+    <main class="hero">
+
+        <!-- Five Clickable Buttons -->
+        <nav class="side-buttons">
+
+            <button onclick="openPage('story')">
+                <span class="button-icon">♡</span>
+                <span>Our Little Story</span>
+                <b>›</b>
+            </button>
+
+            <button onclick="window.location.href='soul.html'">
+                <span>Soul Recognition Theory</span>
+                <b>→</b>
+            </button>
+
+            <button onclick="window.location.href='what-i-feel.html'">
+                <span class="button-icon">☆</span>
+                <span>What I Feel</span>
+                <b>›</b>
+            </button>
+
+            <button onclick="window.location.href='video-diary.html'">
+                <span class="button-icon">▣</span>
+                <span>Video Diary</span>
+                <b>›</b>
+            </button>
+
+            <button onclick="openPage('forever')">
+                <span class="button-icon">☀</span>
+                <span>Our Forever ?</span>
+                <b>›</b>
+            </button>
+            <button onclick="window.location.href='compatibility.html'">
+                 <span class="button-icon">♡</span>
+                <span>Compatibility</span>
+                <b>›</b>
+            </button>
+            <button onclick="window.location.href='thoughts.html'">
+                <span class="button-icon">♡</span>
+                <span>Your Thoughts</span>
+                <b>›</b>
+            </button>
+
+        </nav>
+
+        <!-- Scroll Indicator -->
+        <a href="#more" class="scroll-explore">
+            <div class="scroll-line">
+                <span>♡</span>
+            </div>
+            <p>Scroll to explore</p>
+            <div class="scroll-mouse">♙<br>↓</div>
+        </a>
+
+    </main>
+
+    <!-- Content Area -->
+    <!-- Our Little Story -->
+<section id="story" class="story-section">
+
+    <div class="story-heading">
+        <p>JUST BETWEEN US</p>
+        <h1>Our Little Story ♡</h1>
+    </div>
+
+    <div class="scrapbook">
+
+        <div class="story-text">
+            <h2>Dear Tripathy,</h2>
+
+            <h3>Our Little Story ♡</h3>
+
+            <span class="subtitle">
+                A LITTLE SOMETHING I WANTED TO KEEP
+            </span>
+
+            <p>
+                I don't know what the future holds for us,
+                but I do know that meeting you became a
+                memory I want to cherish.
+            </p>
+
+            <p>
+                I'm not asking you to figure out your feelings
+                overnight. Take your time, let things happen
+                naturally. I just hope you don't give up on us
+                before we get a chance to discover what
+                we could be.
+            </p>
+
+            <p class="signature">With all my heart, ♡</p>
+        </div>
+
+        <div class="story-photo">
+            <img src="couple.webp" alt="Our little memory">
+            <p>just us.</p>
+        </div>
+
+    </div>
+
+    <div class="story-footer">
+        Some people just leave a little more warmth in your heart. ♡
+    </div>
+
+</section>
+
+    <!-- Popup Window -->
+    <div class="modal" id="modal">
+
+        <div class="modal-content">
+
+            <button class="close-button" onclick="closePage()">×</button>
+
+            <h2 id="pageTitle"></h2>
+
+            <p id="pageText"></p>
+
+        </div>
+
+    </div>
+
+    <script>
+
+        const pages = {
+
+            story: {
+                title: "Our Little Story ♡",
+                text: "Our memories, little moments and the story we share will live here."
+            },
+
+            soul: {
+                title: "Soul Recognition Theory ✧",
+                text: "Some souls feel familiar even before we truly know each other. Maybe some connections are simply felt by the heart."
+            },
+
+
+            feelings: {
+                title: "What I Feel ♡",
+                text: "Some feelings deserve to be expressed. This space is for everything in my heart."
+            },
+
+            video: {
+                title: "Video Diary ♡",
+                text: "Our special videos and little memories will be added here."
+            },
+
+
+            forever: {
+                title: "Our Forever? ♡",
+                text: "Some stories are worth giving a chance. Maybe this is one of them."
+            }
+
+        };
+
+        
+        function openPage(page) {
+            if (page === "story") {
+                document.getElementById("modal").style.display = "none";
+                document.getElementById("story").scrollIntoView({
+            behavior: "smooth"
+        });
+        return;
+    }
+
+    if (page === "forever") {
+        window.location.href = "forever.html";
+        return;
+    }
+
+    document.getElementById("pageTitle").innerText =
+        pages[page].title;
+
+    document.getElementById("pageText").innerText =
+        pages[page].text;
+
+    document.getElementById("modal").style.display = "flex";
+
+}
+
+        function closePage() {
+
+            document.getElementById("modal").style.display = "none";
+
+        }
+
+        document.getElementById("modal").addEventListener("click", function(event) {
+
+            if (event.target === this) {
+                closePage();
+            }
+
+        });
+
+        document.addEventListener("keydown", function(event) {
+
+            if (event.key === "Escape") {
+                closePage();
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>

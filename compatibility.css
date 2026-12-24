@@ -1,0 +1,290 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f5eee5;
+    color: #60483d;
+    font-family: 'Poppins', sans-serif;
+}
+
+.page {
+    max-width: 1050px;
+    margin: auto;
+    padding: 65px 35px;
+}
+
+/* HEADER */
+
+.heading {
+    text-align: center;
+    position: relative;
+    margin-bottom: 35px;
+}
+
+.eyebrow,
+.card-label {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #a47c70;
+}
+
+.heading h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    font-weight: 500;
+    margin: 15px 0;
+    color: #65483d;
+}
+
+.subtitle {
+    font-size: 13px;
+    color: #987d71;
+}
+
+.decoration {
+    display: block;
+    color: #c58f91;
+    font-size: 28px;
+    margin-top: 15px;
+}
+
+/* INTRO */
+
+.intro {
+    max-width: 650px;
+    margin: 0 auto 55px;
+    text-align: center;
+    font-family: 'Caveat', cursive;
+    font-size: 23px;
+    line-height: 1.5;
+    color: #87675b;
+}
+
+/* ME AND YOU */
+
+.people {
+    display: grid;
+    grid-template-columns: 1fr 60px 1fr;
+    align-items: center;
+    gap: 15px;
+}
+
+.note-card {
+    position: relative;
+    padding: 35px 30px;
+    min-height: 350px;
+    box-shadow: 0 8px 22px rgba(94, 65, 50, 0.10);
+}
+
+.me {
+    background: #f0dfd2;
+    transform: rotate(-1.5deg);
+}
+
+.you {
+    background: #ead9d5;
+    transform: rotate(1.5deg);
+}
+
+.tape {
+    position: absolute;
+    width: 75px;
+    height: 22px;
+    background: rgba(190, 151, 137, 0.35);
+    top: -10px;
+    left: 40%;
+    transform: rotate(-4deg);
+}
+
+.note-card h2 {
+    font-family: 'Caveat', cursive;
+    font-size: 38px;
+    font-weight: 600;
+    margin: 12px 0 20px;
+}
+
+.note-card ul {
+    list-style: none;
+}
+
+.note-card li {
+    font-size: 12px;
+    line-height: 1.7;
+    margin: 12px 0;
+}
+
+.note-card li::before {
+    content: "♡";
+    color: #b77e80;
+    margin-right: 10px;
+}
+
+.card-sign {
+    display: block;
+    text-align: right;
+    font-family: 'Caveat', cursive;
+    font-size: 19px;
+    margin-top: 22px;
+}
+
+.heart-divider {
+    text-align: center;
+    font-size: 35px;
+    color: #bc888b;
+}
+
+.blush-note {
+    font-family: 'Caveat', cursive;
+    font-size: 19px;
+    color: #a47777;
+    margin-top: 15px;
+    line-height: 1.4;
+    text-align: center;
+}
+
+/* COMPATIBILITY */
+
+.compatibility {
+    background: #f0e1dc;
+    padding: 40px;
+    max-width: 720px;
+    margin: 75px auto;
+    box-shadow: 0 8px 22px rgba(94, 65, 50, 0.08);
+}
+
+.compatibility h2 {
+    font-family: 'Caveat', cursive;
+    font-size: 38px;
+    font-weight: 600;
+    text-align: center;
+    margin: 12px 0 35px;
+}
+
+.compatibility > .card-label {
+    text-align: center;
+}
+
+.compat-row {
+    display: grid;
+    grid-template-columns: 175px 1fr 20px;
+    align-items: center;
+    gap: 15px;
+    margin: 22px 0;
+    font-size: 12px;
+}
+
+.line {
+    height: 8px;
+    background: #e3c9c1;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.line span {
+    display: block;
+    height: 100%;
+    background: #b98786;
+    border-radius: 20px;
+}
+
+.compat-row b {
+    color: #ae747b;
+}
+
+.small-note {
+    text-align: center;
+    font-family: 'Caveat', cursive;
+    font-size: 19px;
+    margin-top: 30px;
+    color: #96756b;
+}
+
+/* CLOSING */
+
+.closing {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 50px;
+}
+
+.closing > span {
+    font-size: 30px;
+    color: #bd898c;
+}
+
+.closing h2 {
+    font-family: 'Caveat', cursive;
+    font-size: 34px;
+    margin: 15px 0;
+}
+
+.closing p {
+    font-size: 13px;
+    line-height: 1.9;
+    color: #8b7065;
+}
+
+.signature {
+    font-family: 'Caveat', cursive;
+    font-size: 23px !important;
+    margin-top: 20px;
+}
+
+/* BACK BUTTON */
+
+.back-button {
+    display: block;
+    width: fit-content;
+    margin: auto;
+    text-decoration: none;
+    color: #76574b;
+    border: 1px solid #c7a99c;
+    padding: 12px 22px;
+    border-radius: 30px;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.back-button:hover {
+    background: #e9d8d0;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 650px) {
+
+    .page {
+        padding: 45px 18px;
+    }
+
+    .heading h1 {
+        font-size: 29px;
+    }
+
+    .people {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .heart-divider {
+        transform: rotate(90deg);
+    }
+
+    .note-card {
+        min-height: auto;
+    }
+
+    .compatibility {
+        padding: 30px 18px;
+    }
+
+    .compat-row {
+        grid-template-columns: 115px 1fr 15px;
+        gap: 8px;
+        font-size: 10px;
+    }
+}
